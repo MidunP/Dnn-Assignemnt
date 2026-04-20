@@ -22,8 +22,8 @@ A complete Convolutional Neural Network built from scratch using only NumPy, imp
 
 * Clone the repo
   ```bash
-  git clone <your-github-repo-url>
-  cd <your-repo-folder>
+  git clone https://github.com/MidunP/Dnn-Assignemnt.git
+  cd Dnn-Assignemnt
   ```
 * Install the foundational mathematical libraries
   ```bash
